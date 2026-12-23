@@ -1,0 +1,48 @@
+# Reviewed framework APIs above minSdk 24. Every entry is guarded in source
+# (or is in the API-31-only SignalCallback31 shell loaded only on SDK>=31).
+# Generated from the v1.24 dex; a new above-24 call must be reviewed here.
+# Public WebView: setSafeBrowsingEnabled is called only when SDK_INT >= 26.
+android/webkit/WebSettings|setSafeBrowsingEnabled|(Z)V
+android/app/Notification$Builder|<init>|(Landroid/content/Context;Ljava/lang/String;)V
+android/app/NotificationChannel|<init>|(Ljava/lang/String;Ljava/lang/CharSequence;I)V
+android/app/NotificationChannel|setDescription|(Ljava/lang/String;)V
+android/app/NotificationChannel|setShowBadge|(Z)V
+android/app/NotificationManager|createNotificationChannel|(Landroid/app/NotificationChannel;)V
+android/content/Context|startForegroundService|(Landroid/content/Intent;)Landroid/content/ComponentName;
+android/net/wifi/ScanResult|getWifiStandard|()I
+# WifiReader checks SDK_INT >= 28; older versions use Settings.Secure.LOCATION_MODE.
+android/location/LocationManager|isLocationEnabled|()Z
+android/telephony/CellIdentityGsm|getMccString|()Ljava/lang/String;
+android/telephony/CellIdentityGsm|getMncString|()Ljava/lang/String;
+android/telephony/CellIdentityLte|getBandwidth|()I
+android/telephony/CellIdentityLte|getMccString|()Ljava/lang/String;
+android/telephony/CellIdentityLte|getMncString|()Ljava/lang/String;
+android/telephony/CellIdentityNr|getMccString|()Ljava/lang/String;
+android/telephony/CellIdentityNr|getMncString|()Ljava/lang/String;
+android/telephony/CellIdentityNr|getNci|()J
+android/telephony/CellIdentityNr|getNrarfcn|()I
+android/telephony/CellIdentityNr|getPci|()I
+android/telephony/CellIdentityNr|getTac|()I
+android/telephony/CellIdentityWcdma|getMccString|()Ljava/lang/String;
+android/telephony/CellIdentityWcdma|getMncString|()Ljava/lang/String;
+android/telephony/CellInfoNr|getCellIdentity|()Landroid/telephony/CellIdentity;
+android/telephony/CellInfoNr|getCellSignalStrength|()Landroid/telephony/CellSignalStrength;
+android/telephony/CellSignalStrengthLte|getRsrp|()I
+android/telephony/CellSignalStrengthLte|getRsrq|()I
+android/telephony/CellSignalStrengthLte|getRssi|()I
+android/telephony/CellSignalStrengthLte|getRssnr|()I
+android/telephony/CellSignalStrengthNr|getLevel|()I
+android/telephony/CellSignalStrengthNr|getSsRsrp|()I
+android/telephony/CellSignalStrengthNr|getSsRsrq|()I
+android/telephony/CellSignalStrengthNr|getSsSinr|()I
+android/telephony/SignalStrength|getCellSignalStrengths|()Ljava/util/List;
+android/telephony/TelephonyCallback|<init>|()V
+android/telephony/TelephonyManager$CellInfoCallback|<init>|()V
+android/telephony/TelephonyManager|getServiceState|()Landroid/telephony/ServiceState;
+android/telephony/TelephonyManager|getSignalStrength|()Landroid/telephony/SignalStrength;
+android/telephony/TelephonyManager|registerTelephonyCallback|(Ljava/util/concurrent/Executor;Landroid/telephony/TelephonyCallback;)V
+android/telephony/TelephonyManager|requestCellInfoUpdate|(Ljava/util/concurrent/Executor;Landroid/telephony/TelephonyManager$CellInfoCallback;)V
+android/telephony/TelephonyManager|unregisterTelephonyCallback|(Landroid/telephony/TelephonyCallback;)V
+# CellReader uses elapsed-realtime millisecond timestamps only on API 30+.
+android/telephony/CellInfo|getTimestampMillis|()J
+android/telephony/SignalStrength|getTimestampMillis|()J

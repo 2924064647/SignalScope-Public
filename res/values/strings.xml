@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">信号哨兵</string>
+    <string name="app_sub">SignalScope</string>
+
+    <!-- tabs -->
+    <string name="tab_slot1">卡槽1</string>
+    <string name="tab_slot2">卡槽2</string>
+    <string name="tab_wifi">WiFi</string>
+    <string name="tab_loc">位置</string>
+    <string name="tab_dev">设备</string>
+
+    <!-- common -->
+    <string name="unknown">未知</string>
+    <string name="none">—</string>
+    <string name="confirm">确定</string>
+    <string name="cancel">取消</string>
+    <string name="ok">好</string>
+    <string name="copy_hint">长按文本可复制</string>
+    <string name="permission_needed">需要授予权限才能读取无线参数</string>
+    <string name="permission_grant">去授权</string>
+
+    <!-- section headers -->
+    <string name="sec_slot">卡槽</string>
+    <string name="sec_operator">网络运营商</string>
+    <string name="sec_serving">服务小区</string>
+    <string name="sec_signal">信号强度</string>
+    <string name="sec_neighbor">邻小区</string>
+    <string name="sec_prev">前一个服务小区</string>
+    <string name="sec_wifi">热点列表</string>
+    <string name="sec_channel">信道占用</string>
+    <string name="sec_gnss">卫星</string>
+    <string name="sec_device">设备信息</string>
+    <string name="sec_storage">存储与内存</string>
+    <string name="sec_battery">电池</string>
+
+    <!-- fields -->
+    <string name="f_nettype">网络类型</string>
+    <string name="f_operator">运营商</string>
+    <string name="f_mccmnc">MCC/MNC</string>
+    <string name="f_sim_state">SIM 状态</string>
+    <string name="f_sim_operator">SIM 运营商</string>
+    <string name="f_roaming">漫游</string>
+    <string name="f_band">频段</string>
+    <string name="f_arfcn">频点</string>
+    <string name="f_freq">频率</string>
+    <string name="f_bandwidth">带宽</string>
+    <string name="f_pci">PCI/PSC</string>
+    <string name="f_cellid">小区 ID</string>
+    <string name="f_enodeb">eNodeB/gNodeB</string>
+    <string name="f_tac">TAC/LAC</string>
+    <string name="f_ci_type">小区类型</string>
+    <string name="f_rsrp">RSRP</string>
+    <string name="f_rsrq">RSRQ</string>
+    <string name="f_sinr">SINR</string>
+    <string name="f_rssi">RSSI</string>
+    <string name="f_rxlev">RXLEV</string>
+    <string name="f_ecio">ECIO</string>
+    <string name="f_ss_rsrp">SS-RSRP</string>
+    <string name="f_ss_sinr">SS-SINR</string>
+    <string name="f_ta">定时提前 TA</string>
+    <string name="f_level">信号格</string>
+    <string name="f_ssid">SSID</string>
+    <string name="f_bssid">BSSID</string>
+    <string name="f_channel">信道</string>
+    <string name="f_wifi_freq">频率</string>
+    <string name="f_wifi_rssi">信号</string>
+    <string name="f_wifi_cap">加密方式</string>
+    <string name="f_lat">纬度</string>
+    <string name="f_lon">经度</string>
+    <string name="f_alt">海拔</string>
+    <string name="f_speed">速度</string>
+    <string name="f_bearing">方位角</string>
+    <string name="f_accuracy">精度</string>
+    <string name="f_provider">定位来源</string>
+    <string name="f_sat_count">可见/使用卫星</string>
+    <string name="f_model">型号</string>
+    <string name="f_brand">品牌</string>
+    <string name="f_android">Android 版本</string>
+    <string name="f_sdk">SDK</string>
+    <string name="f_abi">ABI</string>
+    <string name="f_resolution">分辨率</string>
+    <string name="f_density">像素密度</string>
+    <string name="f_cpu">CPU</string>
+    <string name="f_ram">内存 已用/全部</string>
+    <string name="f_rom">存储 已用/全部</string>
+    <string name="f_battery_level">电量</string>
+    <string name="f_battery_temp">温度</string>
+    <string name="f_battery_status">状态</string>
+    <string name="f_ip">IP 地址</string>
+    <string name="f_mac">WiFi MAC</string>
+    <string name="f_uptime">开机时长</string>
+    <string name="f_imei">IMEI</string>
+
+    <!-- actions -->
+    <string name="act_track">轨迹</string>
+    <string name="act_arfcn">频点</string>
+    <string name="act_about">关于</string>
+    <string name="act_export">导出 CSV</string>
+    <string name="act_clear">清空</string>
+    <string name="act_refresh">刷新</string>
+    <string name="act_start_track">开始记录</string>
+    <string name="act_stop_track">停止记录</string>
+    <string name="act_share">分享</string>
+    <string name="act_save">保存</string>
+
+    <!-- arfcn -->
+    <string name="arfcn_title">频点计算器</string>
+    <string name="arfcn_lte">LTE (EARFCN)</string>
+    <string name="arfcn_nr">NR (NR-ARFCN)</string>
+    <string name="arfcn_gsm">GSM (ARFCN)</string>
+    <string name="arfcn_input">输入信道号</string>
+    <string name="arfcn_query">查询</string>
+    <string name="arfcn_result">查询结果</string>
+    <string name="arfcn_dl">下行频率</string>
+    <string name="arfcn_ul">上行频率</string>
+    <string name="arfcn_duplex">双工间隔</string>
+    <string name="arfcn_duplex_mode">双工方式</string>
+    <string name="arfcn_band">频段</string>
+    <string name="arfcn_range">信道范围</string>
+    <string name="arfcn_bad">超出范围或无对应频段</string>
+    <string name="arfcn_table">频段对照表</string>
+    <string name="arfcn_bandhint">点击任意频段查看信道范围</string>
+
+    <!-- track -->
+    <string name="track_title">信号轨迹</string>
+    <string name="track_empty">暂无轨迹点，请开始记录</string>
+    <string name="track_points">轨迹点</string>
+    <string name="track_exported">已导出到</string>
+    <string name="track_export_fail">导出失败</string>
+    <string name="track_legend">图例</string>
+
+    <!-- misc -->
+    <string name="speedtest_title">网速测试</string>
+    <string name="site_import_title">工参导入</string>
+    <string name="site_map_title">基站地图</string>
+    <string name="indoor_title">室内覆盖</string>
+    <string name="watermark_camera_title">网优水印相机</string>
+    <string name="no_net">无网络连接</string>
+    <string name="no_cell">暂无小区信息（部分机型需开启定位权限）</string>
+    <string name="wifi_off">WiFi 未开启</string>
+    <string name="loc_off">定位未开启</string>
+    <string name="about_text">信号哨兵 SignalScope\n\n本程序为学习性质的独立实现，通过公开的 Android Telephony / WiFi / GNSS API 读取无线参数，不包含任何原始应用的代码、资源或密钥。\n\n功能：双卡小区信息（按卡隔离）、SS-RSRP/SS-SINR 指标、实时信号曲线、邻区、WiFi 热点与信道占用、GNSS 状态、高德在线地图信号轨迹、工参 CSV 导入与服务小区匹配、基站地图、室内覆盖测试、LTE/NR/GSM 频点计算、网优水印相机（本地 Camera2 实时水印、EXIF 方向校正、系统相册 DCIM/信号哨兵直存）。\n\n联网用于下载高德在线地图瓦片，以及内嵌的中国科学技术大学官方测速页面（test.ustc.edu.cn / test6.ustc.edu.cn）；测速页面可能使用 Cookie/WebStorage，且测速会消耗流量，开始测速前请自行确认。无广告、无统计、无上报。</string>
+</resources>

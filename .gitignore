@@ -1,0 +1,20 @@
+# Build outputs and local signing material (never commit keys/keystores)
+/build/
+/build-debug/
+/.stage-*/
+*.apk
+*.idsig
+*.p12
+*.jks
+*.keystore
+
+# Local machine / IDE files
+local.properties
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
+
+# Local scratch
+*.log
+*.tmp
